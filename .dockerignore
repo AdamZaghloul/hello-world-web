@@ -1,0 +1,10 @@
+# Secrets must never end up in the image (pushed images can be public).
+.env
+.env.*
+*.deb
+
+# Not needed for the build.
+.git
+README.md
+Dockerfile
+.dockerignore
